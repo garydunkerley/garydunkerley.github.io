@@ -9,12 +9,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a doctoral candidate at the [University of Georgia](https://www.math.uga.edu/) where I am advised by [Akram Alishahi](https://akramalishahi.github.io/). 
+Hello!
+I'm a doctoral candidate at the [University of Georgia](https://www.math.uga.edu/) where I am studying under the guidance of [Akram Alishahi](https://akramalishahi.github.io/).  
 
 We co-organize the _Topology Working Seminar_ at UGA. 
 
-I am interested in questions related to surfaces in 4-manifolds, smooth concordance invariants, and link homology. 
+My research studies questions related to surfaces in 4-manifolds, smooth concordance invariants, and link homology. 
 
-
+I'm on the job market this year!
 
 
